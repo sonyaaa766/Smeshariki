@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Смешарики • Плато — новый сезон</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Comfortaa:wght@400;600;700&family=Montserrat+Alternates:wght@500;700;900&family=Rubik:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="stars" class="stars" aria-hidden="true"></canvas>
+
+  <div class="bg-blobs" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <header class="header">
+    <a class="logo" href="#top">
+      <span class="logo__icon">🌈</span>
+      <span class="logo__text">Смешарики <b>Плато</b></span>
+    </a>
+    <nav class="nav">
+      <a href="#about">О серии</a>
+      <a href="#heroes">Герои</a>
+      <a href="#episodes">Серии</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#quiz">Викторина</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__content glass">
+        <p class="eyebrow">✨ премьера сезона</p>
+        <h1>Смешарики<br><span class="gradient-text">Плато</span></h1>
+        <p class="lead">
+          Круглая компания отправляется в новое приключение — на загадочное
+          высокогорье, где заканчиваются карты и начинается магия дружбы.
+        </p>
+        <div class="hero__actions">
+          <a href="#episodes" class="btn btn--primary">▶ Смотреть серии</a>
+          <a href="#heroes" class="btn btn--ghost">Познакомиться</a>
+        </div>
+        <div class="hero__stats">
+          <div><strong>9</strong><span>героев</span></div>
+          <div><strong>52</strong><span>серии</span></div>
+          <div><strong>∞</strong><span>эмоций</span></div>
+        </div>
+      </div>
+
+      <div class="hero__scene glass">
+        <div class="scene">
+          <img class="scene__photo"
+               src="https://picsum.photos/seed/plato-hero/1200/900"
+               alt="Горное плато на рассвете" loading="eager">
+          <div class="scene__light"></div>
+          <div class="scene__characters">
+            <span class="peek peek--1">🐰</span>
+            <span class="peek peek--2">🦔</span>
+            <span class="peek peek--3">🐷</span>
+            <span class="peek peek--4">🐑</span>
+            <span class="peek peek--5">🫎</span>
+          </div>
+        </div>
+        <div class="badge">серия • Плато</div>
+      </div>
+    </section>
+
+    <!-- О СЕРИИ -->
+    <section id="about" class="section">
+      <div class="section__head">
+        <p class="eyebrow">о чём история</p>
+        <h2>Добро пожаловать на <span class="gradient-text">Плато</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <article class="card glass">
+          <div class="card__icon card__icon--pink">🎬</div>
+          <h3>Яркий сюжет</h3>
+          <p>Каждая серия — маленькое приключение с юмором и неожиданной развязкой.</p>
+        </article>
+        <article class="card glass">
+          <div class="card__icon card__icon--blue">🤝</div>
+          <h3>Настоящая дружба</h3>
+          <p>Смешарики снова доказывают: вместе можно всё — даже покорить плато.</p>
+        </article>
+        <article class="card glass">
+          <div class="card__icon card__icon--yellow">✨</div>
+          <h3>Волшебная атмосфера</h3>
+          <p>Красочный мир, тёплый юмор и настроение настоящего праздника.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ГЕРОИ (фото + emoji) -->
+    <section id="heroes" class="section">
+      <div class="section__head">
+        <p class="eyebrow">круглая компания</p>
+        <h2>Наши <span class="gradient-text">герои</span></h2>
+      </div>
+
+      <div class="heroes-grid">
+
+        <article class="hero-card glass" data-color="#3B82F6">
+          <div class="hero-card__img">
+            <img class="hero-card__photo"
+                 src="https://picsum.photos/seed/krosh/500/500"
+                 alt="Крош" loading="lazy" onerror="this.remove()">
+            <span class="hero-card__emoji">🐰</span>
+          </div>
+          <h3>Крош</h3>
+          <p>Энергия, смех и идеи на миллион.</p>
+        </article>
+
+        <article class="hero-card glass" data-color="#8B5CF6">
+          <div class="hero-card__img">
+            <img class="hero-card__photo"
+                 src="https://picsum.photos/seed/yozhik/500/500"
+                 alt="Ёжик" loading="lazy" onerror="this.remove()">
+            <span class="hero-card__emoji">🦔</span>
+          </div>
+          <h3>Ёжик</h3>
+          <p>Аккуратный, добрый и очень внимательный.</p>
+        </article>
+
+        <article class="hero-card glass" data-color="#EC4899">
+          <div class="hero-card__img">
+            <img class="hero-card__photo"
+                 src="https://picsum.photos/seed/nyusha/500/500"
+                 alt="Нюша" loading="lazy" onerror="this.remove()">
+            <span class="hero-card__emoji">🐷</span>
+          </div>
+          <h3>Нюша</h3>
+          <p>Красавица, которая любит приключения.</p>
+        </article>
+
+        <article class="hero-card glass" data-color="#A78BFA">
+          <div class="hero-card__img">
+            <img class="hero-card__photo"
+                 src="https://picsum.photos/seed/barash/500/500"
+                 alt="Бараш" loading="lazy" onerror="this.remove()">
+            <span class="hero-card__emoji">🐑</span>
+          </div>
+          <h3>Бараш</h3>
+          <p>Поэт и философ круглой компании.</p>
+        </article>
+
+        <article class="hero-card glass" data-color="#F59E0B">
+          <div class="hero-card__img">
+            <img class="hero-card__photo"
+                 src="https://picsum.photos/seed/losyash/500/500"
+                 alt="Лосяш" loading="lazy" onerror="this.remove()">
+            <span class="hero-card__emoji">🫎</span>
+          </div>
+          <h3>Лосяш</h3>
+          <p>Учёный, готовый всё исследовать.</p>
+        </article>
+
+        <article class="hero-card glass" data-color="#B45309">
+          <div class="hero-card__img">
+            <img class="hero-card__photo"
+                 src="https://picsum.photos/seed/kopatych/500/500"
+                 alt="Копатыч" loading="lazy" onerror="this.remove()">
+            <span class="hero-card__emoji">🐻</span>
+          </div>
+          <h3>Копатыч</h3>
+          <p>Хозяин огорода и надёжный друг.</p>
+        </article>
+
+        <article class="hero-card glass" data-color="#7C3AED">
+          <div class="hero-card__img">
+            <img class="hero-card__photo"
+                 src="https://picsum.photos/seed/sovunya/500/500"
+                 alt="Совунья" loading="lazy" onerror="this.remove()">
+            <span class="hero-card__emoji">🦉</span>
+          </div>
+          <h3>Совунья</h3>
+          <p>Мудрая и заботливая наставница.</p>
+        </article>
+
+        <article class="hero-card glass" data-color="#06B6D4">
+          <div class="hero-card__img">
+            <img class="hero-card__photo"
+                 src="https://picsum.photos/seed/pin/500/500"
+                 alt="Пин" loading="lazy" onerror="this.remove()">
+            <span class="hero-card__emoji">🐧</span>
+          </div>
+          <h3>Пин</h3>
+          <p>Изобретатель и механик.</p>
+        </article>
+
+        <article class="hero-card glass" data-color="#1E3A8A">
+          <div class="hero-card__img">
+            <img class="hero-card__photo"
+                 src="https://picsum.photos/seed/karkarych/500/500"
+                 alt="Кар-Карыч" loading="lazy" onerror="this.remove()">
+            <span class="hero-card__emoji">🐦</span>
+          </div>
+          <h3>Кар-Карыч</h3>
+          <p>Артист с богатым прошлым.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- СЕРИИ -->
+    <section id="episodes" class="section">
+      <div class="section__head">
+        <p class="eyebrow">сезон 1</p>
+        <h2>Серии <span class="gradient-text">Плато</span></h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card glass">
+            <span class="timeline__num">01</span>
+            <h3>Открытие Плато</h3>
+            <p>Друзья находят вход в неизведанное высокогорье и делают первый шаг.</p>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card glass">
+            <span class="timeline__num">02</span>
+            <h3>Край света</h3>
+            <p>Карты заканчиваются, а путь — нет. Что скрывается за горизонтом?</p>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card glass">
+            <span class="timeline__num">03</span>
+            <h3>Тайна старого компаса</h3>
+            <p>Находка Пина указывает путь дальше — но куда именно?</p>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card glass">
+            <span class="timeline__num">04</span>
+            <h3>Гроза над Плато</h3>
+            <p>Команде предстоит пережить стихию и научиться доверять друг другу.</p>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card glass">
+            <span class="timeline__num">05</span>
+            <h3>Возвращение домой</h3>
+            <p>Финальная серия сезона. Друзья возвращаются — но уже другими.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ВИДЕО -->
+    <section class="section">
+      <div class="section__head">
+        <p class="eyebrow">трейлер</p>
+        <h2>Смотри <span class="gradient-text">онлайн</span></h2>
+      </div>
+
+      <div class="video glass">
+        <img class="video__bg"
+             src="https://picsum.photos/seed/plato-video/1600/900"
+             alt="Трейлер Смешарики Плато" loading="lazy">
+        <div class="video__overlay"></div>
+        <div class="video__title">Смешарики • Плато</div>
+        <button class="video__play" aria-label="Играть">
+          <svg viewBox="0 0 24 24" width="42" height="42">
+            <path d="M8 5v14l11-7z" fill="#fff"/>
+          </svg>
+        </button>
+        <div class="video__caption">Трейлер нового сезона • 1:20</div>
+      </div>
+    </section>
+
+    <!-- ГАЛЕРЕЯ -->
+    <section id="gallery" class="section">
+      <div class="section__head">
+        <p class="eyebrow">кадры</p>
+        <h2>Галерея <span class="gradient-text">Плато</span></h2>
+      </div>
+
+      <div class="gallery">
+        <figure class="gallery__item">
+          <img src="https://picsum.photos/seed/plato-sunrise/800/600" alt="Восход над плато" loading="lazy">
+          <figcaption>Восход над плато</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="https://picsum.photos/seed/plato-stars/800/600" alt="Звёздная ночь" loading="lazy">
+          <figcaption>Звёздная ночь</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="https://picsum.photos/seed/plato-forest/800/600" alt="Волшебный лес" loading="lazy">
+          <figcaption>Волшебный лес</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="https://picsum.photos/seed/plato-sunset/800/600" alt="Закат у моря" loading="lazy">
+          <figcaption>Закат у моря</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="https://picsum.photos/seed/plato-lake/800/600" alt="Горное озеро" loading="lazy">
+          <figcaption>Горное озеро</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="https://picsum.photos/seed/plato-mist/800/600" alt="Таинственный туман" loading="lazy">
+          <figcaption>Таинственный туман</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="https://picsum.photos/seed/plato-reflect/800/600" alt="Отражение в озере" loading="lazy">
+          <figcaption>Отражение в озере</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="https://picsum.photos/seed/plato-mountains/800/600" alt="Закат в горах" loading="lazy">
+          <figcaption>Закат в горах</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ФАКТЫ -->
+    <section id="facts" class="section">
+      <div class="section__head">
+        <p class="eyebrow">интересное</p>
+        <h2>Факты о <span class="gradient-text">серии</span></h2>
+      </div>
+
+      <div class="facts glass">
+        <div class="fact"><strong data-count="52">00</strong><span>серий в сезоне</span></div>
+        <div class="fact"><strong data-count="9">00</strong><span>любимых героев</span></div>
+        <div class="fact"><strong data-count="365">000</strong><span>дней съёмок</span></div>
+        <div class="fact"><strong data-count="100">000</strong><span>% доброты</span></div>
+      </div>
+    </section>
+
+    <!-- ВИКТОРИНА -->
+    <section id="quiz" class="section">
+      <div class="section__head">
+        <p class="eyebrow">проверь себя</p>
+        <h2>Викторина <span class="gradient-text">Смешариков</span></h2>
+      </div>
+
+      <div class="quiz glass" id="quizBox">
+        <div class="quiz__progress"><span id="quizProgress"></span></div>
+        <div class="quiz__content" id="quizContent"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__logo">🌈 Смешарики • Плато</div>
+    <p>Фанатская страница. Сделано с любовью к круглой компании.</p>
+    <p class="footer__small">HTML • CSS • JavaScript • без библиотек</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
